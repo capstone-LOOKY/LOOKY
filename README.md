@@ -55,8 +55,6 @@ flowchart LR
 | [`backend/`](backend/) | <!-- 규리: 한 줄 설명 --> 위치 변환, 위험도 산정, MQTT 수신, REST API | 김규리 |
 | [`frontend/`](frontend/) | React 지도 기반 관제 대시보드, 5초 주기 조회, 새 재난 알림, 관측 이미지·상황 해설 표시, 해결 처리 | 윤수빈 |
 
-실행 방법은 각 폴더의 README를 참고해 주세요.
-
 ## 기술 스택
 
 - **AI / Edge:** GeoChat-7B, PyTorch, Transformers, QLoRA, llm-compressor (AWQ), vLLM, Docker, EXAONE 4.0 1.2B (Ollama)
