@@ -51,8 +51,8 @@ flowchart LR
 
 | 폴더 | 내용 | 담당 |
 |---|---|---|
-| [`ai/`](ai/) | 데이터셋 구축, QLoRA 학습, AWQ 양자화, 평가, Edge 추론·전송, 알람 문장 생성 | 박지원 |
-| [`backend/`](backend/) | <!-- 규리: 한 줄 설명 --> 위치 변환, 위험도 산정, MQTT 수신, REST API | 김규리 |
+| [`ai/`](ai/) | VLM 커스텀 데이터셋 구축, QLoRA 파인튜닝 학습, AWQ 양자화, 평가, Edge 추론·전송, 알람 문장 생성 | 박지원 |
+| [`backend/`](backend/) | MQTT·HTTP 수신, 드론 메타데이터 기반 위치 변환, 기상청·DEM·AHP 위험도 산정, PostGIS 저장, 알람 문장 연동, REST API | 김규리 |
 | [`frontend/`](frontend/) | React 지도 기반 관제 대시보드, 5초 주기 조회, 새 재난 알림, 관측 이미지·상황 해설 표시, 해결 처리 | 윤수빈 |
 
 ## 기술 스택
