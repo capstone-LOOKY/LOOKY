@@ -10,8 +10,7 @@
 
 ## 시연 영상
 
-<!-- 시연 영상 링크 (YouTube 일부 공개 또는 Google Drive) -->
-[▶ 시연 영상 보기](링크)
+[▶ 시연 영상 보기](https://drive.google.com/file/d/1gKFpKYLp30yyjgjg-sgpANEhzYuSGD6t/view?usp=sharing)
 
 산불 영상 프레임을 전송하면 지도에 재난과 VLM 해설이 표시되고, 이어서 실제 드론 사진을 전송하면 새 재난으로 실제 위치에 표시됩니다.
 
@@ -73,11 +72,3 @@ flowchart LR
 | 박지원 | AI, Edge |
 
 지도교수: 안진현 교수님
-
-## 참고문헌
-
-- Kuckreja et al., GeoChat: Grounded Large Vision-Language Model for Remote Sensing, CVPR 2024.
-- Dettmers et al., QLoRA: Efficient Finetuning of Quantized LLMs, NeurIPS 2023.
-- Lin et al., AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration, MLSys 2024.
-- Nasiri et al., Modeling wildfire risk in western Iran based on the integration of AHP and GIS, Environ Monit Assess 2022.
-- Pesonen et al., Boreal Forest Fire: UAV-collected Wildfire Detection and Smoke Segmentation Dataset, 2025.
