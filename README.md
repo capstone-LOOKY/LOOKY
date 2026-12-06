@@ -8,7 +8,7 @@
 
 ## 시연 영상
 
-[▶ 시연 영상 보기](https://drive.google.com/file/d/1gKFpKYLp30yyjgjg-sgpANEhzYuSGD6t/view?usp=sharing)
+[▶ 시연 영상 보기(Google Drive)](https://drive.google.com/file/d/1gKFpKYLp30yyjgjg-sgpANEhzYuSGD6t/view?usp=sharing)
 
 산불 영상 프레임을 전송하면 지도에 재난과 VLM 해설이 표시되고, 이어서 실제 드론 사진을 전송하면 새 재난으로 실제 위치에 표시됩니다.
 
