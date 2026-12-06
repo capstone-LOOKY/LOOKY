@@ -6,9 +6,7 @@ GeoChat-7B를 산불 데이터로 재학습하고, AWQ 4-bit로 경량화해 Edg
 
 ## 파이프라인
 
-```
 데이터셋 구축 → QLoRA 학습 → 병합(HF 형식 변환) → AWQ 4-bit 양자화 → vLLM 추론 → MQTT/HTTP 전송 → 알람 문장 생성
-```
 
 ## 파일 구성
 
